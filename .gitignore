@@ -1,0 +1,9 @@
+# Mac system files
+.DS_Store
+
+# Python environments
+venv/
+__pycache__/
+
+# Environment variables (API Keys)
+.env
